@@ -235,7 +235,14 @@ streamlit run app.py
 # Or, if Python Scripts directory is not on your Windows PATH:
 python -m streamlit run app.py
 ```
+Or simply double-click **`Start-MITM-Sentinel.bat`** on Windows.
 The dashboard will open automatically in your browser at `http://localhost:8501`.
+
+### Optional: Deploy Online via Streamlit Community Cloud
+1. Sign in at [share.streamlit.io](https://share.streamlit.io/) with your GitHub account (`shriyeah2-lgtm`).
+2. Click **Create app** → **Yup, I have an app**.
+3. Select Repository: `shriyeah2-lgtm/MITM-Sentinel`, Branch: `main`, Main file path: `app.py`.
+4. Click **Deploy!** to get a shareable public URL (supports Demo Mode, Active DNS Lookups, and Active TLS Verification; local LAN sniffing requires running locally on your machine).
 
 > **Note on Live Packet Capture:** To use Scapy live sniffing on Windows, launch PowerShell **as Administrator** and ensure **Npcap** is installed. Without Administrator rights, the dashboard still launches cleanly and supports OS ARP cache inspection, Active DNS/TLS checks, and Safe Demo Mode.
 
